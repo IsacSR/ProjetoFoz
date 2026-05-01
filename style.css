@@ -1,0 +1,186 @@
+body {
+    max-width: 750px;
+    margin: 20px auto;
+    background-color: #e6ded3;
+    padding: 30px;
+    border: 5px solid black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    border-bottom: 3px solid black;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #c0392b;
+    font-size: 1.3rem;
+    margin-top: 30px;
+    text-align: center;
+}
+
+h3 {
+    color: #005A9C;
+    border-bottom: 2px solid #bdc3c7;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+/* Tabela de Resumo */
+.tabela-resumo {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #fff;
+    border: 2px solid black;
+}
+
+.tabela-resumo th, .tabela-resumo td {
+    border: 1px solid #bdc3c7;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela-resumo th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.linha-destaque {
+    background-color: #c8e6c9;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+/* My Maps Styling */
+.mapa-container {
+    border: 3px solid black;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+/* Botões de Detalhes */
+.botao-detalhes {
+    background-color: #005A9C;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    list-style: none;
+    display: block;
+    margin: 10px 0;
+    border: 2px solid #004070;
+}
+
+.botao-detalhes:hover {
+    background-color: #004070;
+}
+
+.conteudo-expandido {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 15px;
+    border: 1px solid #005A9C;
+    border-top: none;
+    margin-top: -10px;
+    border-radius: 0 0 4px 4px;
+}
+
+.lista-info {
+    list-style: none;
+    padding: 0;
+}
+
+.item-lista {
+    margin-bottom: 5px;
+}
+
+.titulo-sub {
+    color: #005A9C; 
+    margin: 15px 0 5px 0;
+    font-size: 1rem;
+}
+
+/* Lista de Pedágios Interna Restaurada */
+.lista-pedagios-interna {
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.lista-pedagios-interna li {
+    font-size: 0.85rem;
+    border-left: 3px solid #005A9C;
+    padding-left: 8px;
+    list-style: none;
+    margin-bottom: 4px;
+}
+
+/* Sub-paradas */
+.lista-sub-paradas {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 10px;
+}
+
+.lista-sub-paradas li {
+    font-size: 0.85rem;
+    color: #2c3e50;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Garante que o texto fique colado ao ícone sem espaços feios */
+.ponto-texto {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Botão de Localização Real */
+.btn-loc {
+    text-decoration: none;
+    font-size: 0.7rem;
+    background-color: #005A9C;
+    color: white !important;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: 1px solid #004070;
+    flex-shrink: 0;
+}
+
+.btn-loc:hover {
+    background-color: #004070;
+}
+
+.container-centralizado {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.link-mapa {
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+hr {
+    border: 1px dashed black;
+    margin: 40px 0;
+}
